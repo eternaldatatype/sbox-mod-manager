@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eternaldatatype.github.io/sbox-mod-manager/sitemap.xml
